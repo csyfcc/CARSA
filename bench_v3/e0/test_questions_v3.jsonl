@@ -1,0 +1,4 @@
+{"qid": "demo_q1", "question_zh": "焊前钢板坡口清理有哪些要求？", "condition_text": "焊前", "core": "1", "family": "synthetic_cleaning", "n_answer": 1, "answers": [{"canon_id": "can_groove", "docs": ["SYN-SPEC-01", "SYN-SPEC-02"]}]}
+{"qid": "demo_q2", "question_zh": "焊后焊缝表面缺陷有什么限制？", "condition_text": "焊后", "core": "1", "family": "synthetic_appearance", "n_answer": 1, "answers": [{"canon_id": "can_weld", "docs": ["SYN-SPEC-01", "SYN-SPEC-02"]}]}
+{"qid": "demo_q3", "question_zh": "多厚的钢板焊前需要预热？", "condition_text": "焊前预热", "core": "0", "family": "synthetic_preheat", "n_answer": 1, "answers": [{"canon_id": "can_preheat", "docs": ["SYN-SPEC-01"]}]}
+{"qid": "demo_q4", "question_zh": "装配时对接接头间隙应满足什么要求？", "condition_text": "装配时", "core": "0", "family": "synthetic_fitup", "n_answer": 1, "answers": [{"canon_id": "can_gap", "docs": ["SYN-SPEC-01"]}]}

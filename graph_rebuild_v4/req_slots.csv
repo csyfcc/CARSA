@@ -1,0 +1,12 @@
+req_id,entity_id,entity,entity_type,slot,slot_name,condition_raw,predicate,polarity,modality,clause_id,clause,section_id,section,doc,page,quote,tier
+r_train_groove,ent_groove,坡口,部件,S04,焊前,焊前,处理方法,required,应,c_demo_001,4.1,s_demo_001,焊前准备,TRAIN-SPEC,pdf_page:1,焊前钢板对接坡口表面应清除铁锈、油污和水分。,synthetic_demo
+r_s1_groove,ent_groove,坡口,部件,S04,焊前,焊前,处理方法,required,应,c_demo_001,4.1,s_demo_001,焊前准备,SYN-SPEC-01,pdf_page:1,焊前钢板对接坡口表面应清除铁锈、油污和水分。,synthetic_demo
+r_s2_groove,ent_groove,坡口,部件,S04,焊前,施焊前,处理方法,required,应,c_demo_101,5.2,s_demo_101,坡口清理,SYN-SPEC-02,pdf_page:2,施焊前应对钢板坡口面进行清理并去除铁锈、油污及水分。,synthetic_demo
+r_train_weld,ent_weld,焊缝,部件,S06,焊后,焊后,禁止操作,forbidden,不得,c_demo_002,4.2,s_demo_002,外观要求,TRAIN-SPEC,pdf_page:1,焊缝表面不得有裂纹、气孔和夹渣。,synthetic_demo
+r_s1_weld,ent_weld,焊缝,部件,S06,焊后,焊后,禁止操作,forbidden,不得,c_demo_002,4.2,s_demo_002,外观要求,SYN-SPEC-01,pdf_page:2,焊缝表面不得有裂纹、气孔和夹渣。,synthetic_demo
+r_s2_weld,ent_weld,焊缝,部件,S06,焊后,焊接结束后,禁止操作,forbidden,不得,c_demo_202,6.1,s_demo_202,外观检验,SYN-SPEC-02,pdf_page:3,焊接结束后的焊缝表面不允许存在裂纹、气孔以及夹渣。,synthetic_demo
+r_train_preheat,ent_plate,钢板,材料,S03,预热热处理,焊前预热,温度要求,required,应,c_demo_003,4.3,s_demo_003,预热,TRAIN-SPEC,pdf_page:2,厚度不小于30 mm的钢板焊前应进行预热。,synthetic_demo
+r_s1_preheat,ent_plate,钢板,材料,S03,预热热处理,焊前预热,温度要求,required,应,c_demo_003,4.3,s_demo_003,预热,SYN-SPEC-01,pdf_page:3,厚度不小于30 mm的钢板焊前应进行预热。,synthetic_demo
+r_train_gap,ent_gap,装配间隙,参数,S07,装配吊装,装配时,尺寸要求,required,应,c_demo_004,4.4,s_demo_004,装配,TRAIN-SPEC,pdf_page:2,对接接头的装配间隙应符合焊接工艺文件的规定。,synthetic_demo
+r_s1_gap,ent_gap,装配间隙,参数,S07,装配吊装,装配时,尺寸要求,required,应,c_demo_004,4.4,s_demo_004,装配,SYN-SPEC-01,pdf_page:4,对接接头的装配间隙应符合焊接工艺文件的规定。,synthetic_demo
+r_s1_spatter,ent_weld,焊缝,部件,S06,焊后,焊后,处理方法,required,应,c_demo_005,4.5,s_demo_005,清理,SYN-SPEC-01,pdf_page:4,焊后应清除焊缝表面的飞溅和焊渣。,synthetic_demo

@@ -1,0 +1,6 @@
+# The public CARSA sample and extraction validator use the Python standard library only.
+#
+# The full dense-retrieval experiment scripts in the research repository may require:
+# numpy
+# onnxruntime
+# tokenizers

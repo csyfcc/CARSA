@@ -1,0 +1,6 @@
+{
+  "seed": "synthetic-demo",
+  "held_docs": ["SYN-SPEC-01", "SYN-SPEC-02"],
+  "train_docs": ["TRAIN-SPEC"],
+  "note": "Illustrative split for the synthetic sample only. It is not the paper split."
+}

@@ -1,0 +1,73 @@
+{
+  "note": "Synthetic software sample. Numbers are not paper results.",
+  "n_questions": 4,
+  "summary": {
+    "n": 4,
+    "P": 0.4583,
+    "R": 1.0,
+    "F1": 0.625
+  },
+  "rows": [
+    {
+      "qid": "demo_q1",
+      "gold": [
+        "can_groove"
+      ],
+      "predicted": [
+        "can_groove",
+        "can_preheat",
+        "can_gap"
+      ],
+      "n_gold": 1,
+      "n_predicted": 3,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5
+    },
+    {
+      "qid": "demo_q2",
+      "gold": [
+        "can_weld"
+      ],
+      "predicted": [
+        "can_spatter",
+        "can_weld"
+      ],
+      "n_gold": 1,
+      "n_predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "qid": "demo_q3",
+      "gold": [
+        "can_preheat"
+      ],
+      "predicted": [
+        "can_preheat",
+        "can_groove"
+      ],
+      "n_gold": 1,
+      "n_predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "qid": "demo_q4",
+      "gold": [
+        "can_gap"
+      ],
+      "predicted": [
+        "can_gap",
+        "can_preheat"
+      ],
+      "n_gold": 1,
+      "n_predicted": 2,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    }
+  ]
+}

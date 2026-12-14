@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Research outputs and private data
+data/raw/
+data/private/
+outputs/
+runs/
+bench_v3/e5/
+bench_v3/e28/
+*.log
+*.tmp
+
+# Local model files and indexes
+*.onnx
+*.bin
+*.safetensors
+indexes/

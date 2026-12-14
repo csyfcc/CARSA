@@ -1,0 +1,6 @@
+canon_id,req_id,n_members,members,entity,entity_id,slot,slot_name,predicate,polarity,modality,condition_raw,quote,clause,n_docs,docs
+can_groove,r_s2_groove,3,r_train_groove|r_s1_groove|r_s2_groove,坡口,ent_groove,S04,焊前,处理方法,required,应,施焊前,施焊前应对钢板坡口面进行清理并去除铁锈、油污及水分。,4.1|5.2,3,TRAIN-SPEC|SYN-SPEC-01|SYN-SPEC-02
+can_weld,r_s2_weld,3,r_train_weld|r_s1_weld|r_s2_weld,焊缝,ent_weld,S06,焊后,禁止操作,forbidden,不得,焊接结束后,焊接结束后的焊缝表面不允许存在裂纹、气孔以及夹渣。,4.2|6.1,3,TRAIN-SPEC|SYN-SPEC-01|SYN-SPEC-02
+can_preheat,r_s1_preheat,2,r_train_preheat|r_s1_preheat,钢板,ent_plate,S03,预热热处理,温度要求,required,应,焊前预热,厚度不小于30 mm的钢板焊前应进行预热。,4.3,2,TRAIN-SPEC|SYN-SPEC-01
+can_gap,r_s1_gap,2,r_train_gap|r_s1_gap,装配间隙,ent_gap,S07,装配吊装,尺寸要求,required,应,装配时,对接接头的装配间隙应符合焊接工艺文件的规定。,4.4,2,TRAIN-SPEC|SYN-SPEC-01
+can_spatter,r_s1_spatter,1,r_s1_spatter,焊缝,ent_weld,S06,焊后,处理方法,required,应,焊后,焊后应清除焊缝表面的飞溅和焊渣。,4.5,1,SYN-SPEC-01
