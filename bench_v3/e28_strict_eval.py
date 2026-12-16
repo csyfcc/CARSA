@@ -74,16 +74,17 @@ def size_of(scored, mode, param=None, n_gold=1):
     if mode == "oracle":
         return min(n_gold, n)
     if mode == "gap":
-        cap = max(1, min(CAP, n))
+        if n == 1:
+            return 1
+        cap = min(CAP, n - 1)
         best_i, best_g = 0, -1e18
         for i in range(cap):
             s0 = scored[i][1]
-            s1 = scored[i + 1][1] if i + 1 < n else 0.0
+            s1 = scored[i + 1][1]
             g = (s0 - s1) / (abs(s0) + abs(s1) + 1e-6)
             if g > best_g:
                 best_g, best_i = g, i
-        return max(1, min(best_i + 1, CAP)
-                   )
+        return best_i + 1
     if mode == "rel":
         top = scored[0][1]
         if top <= 0:
@@ -449,7 +450,8 @@ def main():
     print("pairs", json.dumps(res["pairs"], ensure_ascii=False))
     print("factorial", json.dumps(res["factorial"], ensure_ascii=False))
 
-    slim = {k: v for k, v in res.items() if not (isinstance(v, dict) and "rows" in v)}
+    slim = {k: (v["agg"] if isinstance(v, dict) and "rows" in v else v)
+            for k, v in res.items()}
     slim["reachable_ceiling"] = reach
     slim["n_dev"], slim["n_test"], slim["n_pool"] = len(dev), len(test), len(pool)
     slim["tuning"] = tune
